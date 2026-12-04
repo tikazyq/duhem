@@ -13,6 +13,8 @@
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/schema-v0.x-blue.svg" alt="Schema"></a>
 </p>
 
+> Canonical repository: [onsager-ai/duhem](https://github.com/onsager-ai/duhem). This public repository is a personal fork mirror; use the canonical repository for the current project source.
+
 Duhem is the verification runner for AI-built software: one entry point runs every verification layer, gates on all of them, aggregates statistics and indexes evidence. It runs native test frameworks without replacing them, alongside mechanically judged holistic checks.
 
 - **Runnable specs.** A Verification Definition is one artifact: readable intent bound to runnable checks. The thing you read *is* the thing that runs *is* the thing that gates the merge — spec, tests, and code can't drift apart.
